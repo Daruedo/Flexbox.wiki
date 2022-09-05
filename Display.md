@@ -28,4 +28,4 @@ O `display: flex` veio com o intuito de facilitar nossa vida nesses aspectos de 
 
 O `display flex` pode ser um pouco mais complicado de usar tendo em vista que existem diversas propriedades que vem junto da especificação flexible box, todavia tudo isso foi feito para justamente melhorar nosso código.
 
-<a href="https://github.com/Daruedo/Flexbox/wiki/Display">Home</a>
+<a href="https://github.com/Daruedo/Flexbox/wiki">Voltar</a>
