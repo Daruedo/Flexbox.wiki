@@ -1,4 +1,4 @@
-# Flexbox: Display
+# Display
 
 ```
 display: inline;
