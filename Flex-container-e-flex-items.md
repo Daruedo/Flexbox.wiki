@@ -13,3 +13,22 @@ Quando utilizamos `flexbox` temos que ficar atentos em quem colocamos as proprie
 `flex-direction: column;` : 
 `justify-content` trabalha no eixo y enquanto 
 `align-tems` trabalha no eixo x
+
+Propriedades `container`:
+
+* display: flex
+* flex-direction
+* justify-content
+* flex-wrap
+* flex-flow
+* align-items
+* align-content
+
+Propriedades `flex item`:
+
+* order
+* flex-grow
+* flex-shrink
+* flex-basis
+* flex
+* align-self
